@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Ankit",
+        "age": 22,
+        "Phone": 22123535,
+        "email": "abcd",
+        "pin": 1234,
+        "account_no": "4P9d@2",
+        "Balance": 3000
+    },
+    {
+        "name": "Ayush",
+        "age": 23,
+        "Phone": 124266542,
+        "email": "bcde",
+        "pin": 2345,
+        "account_no": "655ba*",
+        "Balance": 0
+    },
+    {
+        "name": "Abhay",
+        "age": 2,
+        "Phone": 124135234,
+        "email": "zczd",
+        "pin": 4567,
+        "account_no": "@jf588",
+        "Balance": 0
+    },
+    {
+        "name": "Abhay",
+        "age": 21,
+        "Phone": 21432543,
+        "email": "cdef",
+        "pin": 3456,
+        "account_no": "99Z@O2",
+        "Balance": 0
+    },
+    {
+        "name": "Ankit",
+        "age": 21,
+        "Phone": 1234567890,
+        "email": "abcd@gmail.com",
+        "pin_hash": "6c2934d274276e2af5d0e861d45bdb47fb774e11acc76d1eebf1d558c0b9afd1",
+        "account_no": "O86@6U",
+        "Balance": 0
+    }
+]
